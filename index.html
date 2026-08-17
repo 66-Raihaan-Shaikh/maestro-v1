@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Maestro — Joinery & Interior Fit-Outs, Bahrain</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=Newsreader:ital,wght@0,400;1,400;1,500&family=IBM+Plex+Mono:wght@400;500&display=swap"
+    rel="stylesheet">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+</head>
+
+<body>
+
+  <div class="grain"><svg>
+      <filter id="n">
+        <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" stitchTiles="stitch" />
+      </filter>
+      <rect width="100%" height="100%" filter="url(#n)" />
+    </svg></div>
+  <div class="progress" id="progress"></div>
+  <div class="cur-dot" id="curDot"></div>
+  <div class="cur-ring" id="curRing"></div>
+
+  <header>
+    <div class="wrap">
+      <div class="logo">MAESTRO</div>
+      <div class="navlinks">
+        <a href="#work" data-hover>Work</a>
+        <a href="#speeds" data-hover>Two Speeds</a>
+        <a href="#manifesto" data-hover>Studio</a>
+        <a href="#contact" data-hover>Contact</a>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-kicker"><span class="dot"></span> BAHRAIN · INTERIOR FIT-OUTS &amp; CUSTOM JOINERY</div>
+      <h1 id="heroHead">
+        <span class="line"><span class="word">Engineered</span></span>
+        <span class="line"><span class="word">for</span> <span class="word accent">Every</span></span>
+        <span class="line"><span class="word">Deadline.</span></span>
+      </h1>
+      <div class="hero-foot">
+        <p class="hero-sub" id="heroSub">From 48-hour event installations to permanent architectural fit-outs, Maestro
+          builds joinery where compromise isn't an option — pre-fabricated in Sitra, installed across the Kingdom.</p>
+        <a class="explore-link" id="heroExplore" href="#work" data-hover><span class="circle">↗</span> Explore the
+          Work</a>
+      </div>
+    </div>
+    <div class="scroll-note">SCROLL TO EXPLORE —</div>
+  </section>
+
+  <section class="work" id="work">
+    <div class="wrap">
+      <div class="work-head reveal">
+        <div class="s-label">SELECTED CAPABILITIES</div>
+        <h2>Two speeds. Four disciplines. One workshop.</h2>
+      </div>
+    </div>
+    <div class="tiles reveal">
+      <div class="tile big" data-hover>
+        <div class="tex tex-a"></div>
+        <div class="grid-lines"></div>
+        <div class="tint"></div>
+        <div class="num">01</div>
+        <div class="body">
+          <div class="cat">Events &amp; Exhibitions</div>
+          <div class="title">Overnight Stand Builds</div>
+          <div class="arrow-wrap">Pre-fabricated, drop-in ready <span>→</span></div>
+        </div>
+      </div>
+      <div class="tile small" data-hover>
+        <div class="tex tex-b"></div>
+        <div class="grid-lines"></div>
+        <div class="tint"></div>
+        <div class="num">02</div>
+        <div class="body">
+          <div class="cat">Banks &amp; ATMs</div>
+          <div class="title">Branch Fit-Outs</div>
+          <div class="arrow-wrap">Zero downtime installs <span>→</span></div>
+        </div>
+      </div>
+      <div class="tile small" data-hover>
+        <div class="tex tex-c"></div>
+        <div class="grid-lines"></div>
+        <div class="tint"></div>
+        <div class="num">03</div>
+        <div class="body">
+          <div class="cat">Hospitality</div>
+          <div class="title">Hotel &amp; Café Joinery</div>
+          <div class="arrow-wrap">Acoustic doors, feature walls <span>→</span></div>
+        </div>
+      </div>
+      <div class="tile big" data-hover>
+        <div class="tex tex-d"></div>
+        <div class="grid-lines"></div>
+        <div class="tint"></div>
+        <div class="num">04</div>
+        <div class="body">
+          <div class="cat">Residential</div>
+          <div class="title">Villa &amp; Apartment Millwork</div>
+          <div class="arrow-wrap">Wardrobes, kitchens, paneling <span>→</span></div>
+        </div>
+      </div>
+      <div class="tile big" data-hover>
+        <div class="tex tex-e"></div>
+        <div class="grid-lines"></div>
+        <div class="tint"></div>
+        <div class="num">05</div>
+        <div class="body">
+          <div class="cat">Case File — Seef</div>
+          <div class="title">12-Day Bank Branch, Night Shifts Only</div>
+          <div class="arrow-wrap">Read the full case file <span>→</span></div>
+        </div>
+      </div>
+      <div class="tile small" data-hover>
+        <div class="tex tex-f"></div>
+        <div class="grid-lines"></div>
+        <div class="tint"></div>
+        <div class="num">06</div>
+        <div class="body">
+          <div class="cat">Sitra Workshop</div>
+          <div class="title">Where It's Built</div>
+          <div class="arrow-wrap">Off-site, then dropped in place <span>→</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="wall">
+    <div class="wall-label">TRUSTED ACROSS BAHRAIN BY</div>
+    <div class="wall-track" id="wallTrack"></div>
+  </div>
+
+  <section class="speeds" id="speeds">
+    <div class="split reveal">
+      <div class="panel fast" data-glow>
+        <div class="spot"></div>
+        <span class="tag">Events &amp; Exhibitions</span>
+        <h3>Fast &amp; Flamboyant</h3>
+        <p class="quote">"Zero room for error. Absolute deadline guarantee."</p>
+        <p class="desc">Temporary doesn't mean fragile. We design, pre-fabricate off-site, and assemble bespoke
+          exhibition stands and event joinery overnight — whether it's Exhibition World Bahrain or a brand pop-up in
+          Seef.</p>
+        <div class="chips">
+          <span class="chip">Modular timber joinery</span>
+          <span class="chip">Integrated media displays</span>
+          <span class="chip">Rapid deployment teams</span>
+        </div>
+      </div>
+      <div class="panel perm" data-glow>
+        <div class="spot"></div>
+        <span class="tag">Interiors &amp; Turnkey Fit-Outs</span>
+        <h3>Permanent &amp; Precise</h3>
+        <p class="quote">"Built to withstand high traffic, Gulf climates, and daily life."</p>
+        <p class="desc">Long-term durability requires structural discipline. We engineer custom millwork, bank branch
+          fit-outs, hotel joinery, and private villas using moisture-controlled timbers and heavy-duty finishes.</p>
+        <div class="chips">
+          <span class="chip">Fire-rated / acoustic doors</span>
+          <span class="chip">Bespoke cabinetry</span>
+          <span class="chip">MEP coordination</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="manifesto" id="manifesto">
+    <div class="wrap">
+      <div class="s-label reveal" style="justify-content:center;">OUTCOME OVER INVOICE</div>
+      <h2 class="reveal">Contracts set the baseline.<br>You set the standards.</h2>
+      <div class="guarantees">
+        <div class="g-card reveal">
+          <div class="g-label">Midnight Promise</div>
+          <h4>On-Site Until Seamless</h4>
+          <p>If an event doors-open is at 8:00 AM, our master joiners and painters stay until every edge is right —
+            midnight or 4:00 AM.</p>
+          <div class="g-line"></div>
+        </div>
+        <div class="g-card reveal">
+          <div class="g-label">Site-Adaptable Craft</div>
+          <h4>Re-Tooled Same Day</h4>
+          <p>When site dimensions deviate from drawings, we re-tool in the Sitra workshop immediately to keep your
+            critical path moving.</p>
+          <div class="g-line"></div>
+        </div>
+        <div class="g-card reveal">
+          <div class="g-label">90-Day Sweep</div>
+          <h4>We Come Back</h4>
+          <p>Handing over keys isn't the end. We return at 30 and 90 days to inspect and adjust whatever needs tuning.
+          </p>
+          <div class="g-line"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="case">
+    <div class="wrap">
+      <div class="plate reveal">
+        <div class="plate-head">
+          <div>
+            <div class="proj">Private Bank Branch — Seef District</div>
+            <div class="meta">SCOPE: Turnkey joinery &amp; ATM surrounds</div>
+          </div>
+          <div class="plate-time"><span class="count" data-count-to="12">0</span> DAYS — NIGHT SHIFTS ONLY</div>
+        </div>
+        <div class="plate-body">
+          <div class="plate-col">
+            <div class="step">01 · Challenge</div>
+            <h5>15mm floor deviation, main teller line</h5>
+            <p>Uneven floor levels threatened to misalign the custom timber feature wall panels before install.</p>
+          </div>
+          <div class="plate-col">
+            <div class="step">02 · Extra Mile</div>
+            <h5>Re-engineered overnight, not delayed</h5>
+            <p>Rather than a 5-day floor re-screed, carpenters re-engineered the mounting brackets overnight,
+              custom-scribing each panel.</p>
+          </div>
+          <div class="plate-col">
+            <div class="step">03 · Outcome</div>
+            <h5>Opened on schedule, 8:00 AM Sunday</h5>
+            <p>Zero interruption to banking services — every joint scribed flush to the finished floor line.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="wrap">
+      <div class="s-label reveal">START A PROJECT</div>
+      <h2 class="reveal">Let's Build<br>The Impossible One.</h2>
+      <div class="contact-row reveal">
+        <p class="lede">Whether it's a stand that needs to stand for three days or a kitchen that needs to last thirty
+          years — send the brief and we'll tell you honestly what it takes.</p>
+        <div class="contact-ctas">
+          <a class="btn-amber magnetic" href="#" data-hover><span>WhatsApp Us Directly</span></a>
+          <a class="btn-outline-light magnetic" href="#" data-hover><span>Call the Sitra Workshop</span></a>
+        </div>
+      </div>
+      <form class="form-block reveal">
+        <div class="form-row"><label for="name">Name</label><input id="name" type="text" placeholder="Your name"></div>
+        <div class="form-row"><label for="org">Company / Project</label><input id="org" type="text"
+            placeholder="Bank, agency, or your own name"></div>
+        <div class="form-row full"><label for="type">This project is</label>
+          <select id="type">
+            <option>An event / exhibition build</option>
+            <option>A commercial or bank fit-out</option>
+            <option>A hospitality project</option>
+            <option>A private villa or apartment</option>
+            <option>Something else</option>
+          </select>
+        </div>
+        <div class="form-row full"><label for="brief">Brief</label><textarea id="brief" rows="3"
+            placeholder="Scope, timeline, location..."></textarea></div>
+        <div class="form-row full"><button type="button" class="btn-amber magnetic" style="cursor:pointer;border:none;"
+            data-hover><span>Send Brief →</span></button></div>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap foot-row">
+      <span>MAESTRO — JOINERY &amp; INTERIOR FIT-OUTS · KINGDOM OF BAHRAIN</span>
+      <span>© 2026 MAESTRO. PROTOTYPE BUILD.</span>
+    </div>
+  </footer>
+
+  <script>
+    gsap.registerPlugin(ScrollTrigger);
+
+    const wallText = "EXHIBITION AGENCIES — BANKS & ATMS — HOTELS & RESTAURANTS — INTERIOR DESIGNERS — SCHOOLS — VILLA OWNERS — CONTRACTORS — ";
+    const wt = document.getElementById('wallTrack');
+    wt.innerHTML = `<span>${wallText}</span><span>${wallText}</span>`;
+
+    const progress = document.getElementById('progress');
+    window.addEventListener('scroll', () => {
+      const h = document.documentElement;
+      progress.style.width = (h.scrollTop / (h.scrollHeight - h.clientHeight) * 100) + '%';
+    });
+
+    const dot = document.getElementById('curDot');
+    const ring = document.getElementById('curRing');
+    let mx = 0, my = 0, rx = 0, ry = 0;
+    window.addEventListener('mousemove', e => { mx = e.clientX; my = e.clientY; dot.style.left = mx + 'px'; dot.style.top = my + 'px'; });
+    (function loop() { rx += (mx - rx) * 0.16; ry += (my - ry) * 0.16; ring.style.left = rx + 'px'; ring.style.top = ry + 'px'; requestAnimationFrame(loop); })();
+    document.querySelectorAll('[data-hover]').forEach(el => {
+      el.addEventListener('mouseenter', () => ring.classList.add('hovering'));
+      el.addEventListener('mouseleave', () => ring.classList.remove('hovering'));
+    });
+
+    document.querySelectorAll('.magnetic').forEach(btn => {
+      btn.addEventListener('mousemove', e => {
+        const r = btn.getBoundingClientRect();
+        gsap.to(btn, { x: (e.clientX - r.left - r.width / 2) * 0.25, y: (e.clientY - r.top - r.height / 2) * 0.45, duration: 0.4, ease: 'power3.out' });
+      });
+      btn.addEventListener('mouseleave', () => gsap.to(btn, { x: 0, y: 0, duration: 0.5, ease: 'elastic.out(1,0.4)' }));
+    });
+
+    document.querySelectorAll('[data-glow]').forEach(card => {
+      card.addEventListener('mousemove', e => {
+        const r = card.getBoundingClientRect();
+        card.style.setProperty('--x', ((e.clientX - r.left) / r.width * 100) + '%');
+        card.style.setProperty('--y', ((e.clientY - r.top) / r.height * 100) + '%');
+      });
+    });
+
+    window.addEventListener('DOMContentLoaded', () => {
+      const tl = gsap.timeline({ defaults: { ease: 'power4.out' } });
+      tl.to('#heroHead .word', { y: 0, duration: 1.2, stagger: 0.06 })
+        .to('#heroSub', { opacity: 1, duration: 0.7 }, '-=0.5')
+        .to('#heroExplore', { opacity: 1, duration: 0.7 }, '-=0.5');
+    });
+
+    gsap.utils.toArray('.reveal').forEach(el => {
+      gsap.fromTo(el, { opacity: 0, y: 40 }, {
+        opacity: 1, y: 0, duration: 0.9, ease: 'power3.out',
+        scrollTrigger: { trigger: el, start: 'top 88%', end: 'bottom 12%', toggleActions: 'restart reverse restart reverse' }
+      });
+    });
+    gsap.utils.toArray('.guarantees').forEach(grid => {
+      gsap.fromTo(grid.children, { opacity: 0, y: 26 }, {
+        opacity: 1, y: 0, duration: 0.7, stagger: 0.08, ease: 'power3.out',
+        scrollTrigger: { trigger: grid, start: 'top 88%', end: 'bottom 12%', toggleActions: 'restart reverse restart reverse' }
+      });
+    });
+    document.querySelectorAll('[data-count-to]').forEach(el => {
+      const target = parseInt(el.getAttribute('data-count-to'), 10);
+      ScrollTrigger.create({
+        trigger: el, start: 'top 90%', end: 'bottom 10%',
+        onEnter: () => gsap.fromTo(el, { innerText: 0 }, { innerText: target, duration: 1.3, ease: 'power2.out', snap: 'innerText' }),
+        onEnterBack: () => gsap.fromTo(el, { innerText: 0 }, { innerText: target, duration: 1.3, ease: 'power2.out', snap: 'innerText' })
+      });
+    });
+  </script>
+</body>
+
+</html>
